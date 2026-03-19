@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpaceInMazers</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Choose your difficulty</h1>
+    <div class="button-row">
+      <button class="difficulty easy" data-difficulty="easy">Easy</button>
+      <button class="difficulty medium" data-difficulty="medium">Medium</button>
+      <button class="difficulty hard" data-difficulty="hard">Hard</button>
+    </div>
+
+    <div class="game-panel">
+      <div id="hud">Press difficulty to begin</div>
+      <canvas id="gameCanvas" width="480" height="640" aria-label="maze game canvas"></canvas>
+      <div id="gameStatus"></div>
+    </div>
+  </main>
+  <script src="gamelogic.js"></script>
+</body>
+</html>
